@@ -1,0 +1,484 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE article PUBLIC "-//ES//DTD journal article DTD version 5.7.0//EN//XML" "art570.dtd">
+<article docsubtype="fla" xmlns:ce="http://www.elsevier.com/xml/common/dtd" xmlns:sa="http://www.elsevier.com/xml/common/struct-aff/dtd" xmlns:sb="http://www.elsevier.com/xml/common/struct-bib/dtd" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <item-info>
+    <jid>BB</jid>
+    <ce:article-number>Random content</ce:article-number>
+    <ce:pii>S0890-5096(10)00298-0</ce:pii>
+    <ce:doi>10.1016/j.atmosenv.2013.11.066</ce:doi>
+    <ce:document-thread>Sample text</ce:document-thread>
+    <ce:copyright type="full-transfer" year="2013">Elsevier B.V.</ce:copyright>
+  </item-info>
+  <ce:floats>
+    <ce:figure id="fig1">
+      <ce:label>Fig. 1</ce:label>
+      <ce:caption id="cap00010">
+        <ce:simple-para id="fspara00015">Technology adoption chart.</ce:simple-para>
+      </ce:caption>
+      <ce:alt-text role="short" id="alttext00010">Fig. 1</ce:alt-text>
+      <ce:link locator="gr1" xlink:type="simple" xlink:role="http://data.elsevier.com/vocabulary/ElsevierContentTypes/23.4" xlink:href="pii:S1352231013009163/gr1"/>
+    </ce:figure>
+    <ce:figure id="fig2">
+      <ce:label>Fig. 2</ce:label>
+      <ce:caption id="cap00020">
+        <ce:simple-para id="fspara00025">Performance analysis results.</ce:simple-para>
+      </ce:caption>
+      <ce:alt-text role="short" id="alttext00020">Fig. 2</ce:alt-text>
+      <ce:link locator="gr2" xlink:type="simple" xlink:role="http://data.elsevier.com/vocabulary/ElsevierContentTypes/23.4" xlink:href="pii:S1352231013009163/gr2"/>
+    </ce:figure>
+    <ce:table id="tbl1" frame="topbot" colsep="0" rowsep="0">
+      <ce:label>Table 1</ce:label>
+      <ce:caption id="cap00010">
+        <ce:simple-para id="tspara00015">Summary of the experimental conditions for the warm extruded LM1B BMGs.</ce:simple-para>
+      </ce:caption>
+      <ce:alt-text role="short" id="alttext00010">Table 1</ce:alt-text>
+      <tgroup cols="4">
+        <colspec colnum="1" colname="col1"/>
+        <colspec colnum="2" colname="col2"/>
+        <colspec colnum="3" colname="col3"/>
+        <colspec colnum="4" colname="col4"/>
+        <thead>
+          <row rowsep="1" valign="top">
+            <entry>Parameters</entry>
+            <entry>Numerical Value/Names</entry>
+            <entry>Parameters</entry>
+            <entry>Numerical Value/Names</entry>
+          </row>
+        </thead>
+        <tbody>
+          <row valign="top">
+            <entry align="left">Emission Source Type</entry>
+            <entry align="left">Cone</entry>
+            <entry align="left">Quantity of Flow</entry>
+            <entry align="left">50</entry>
+          </row>
+          <row valign="top">
+            <entry align="left">Particle type</entry>
+            <entry align="left">Red Clay</entry>
+            <entry align="left">
+              Density (kg/m
+              <ce:sup>3</ce:sup>
+              )
+            </entry>
+            <entry align="left">3000</entry>
+          </row>
+        </tbody>
+      </tgroup>
+    </ce:table>
+    <ce:textbox id="box1">
+      <ce:label>Box 1</ce:label>
+      <ce:caption id="cap00010">
+        <ce:simple-para id="bspara00015">CRP measurement methods.</ce:simple-para>
+      </ce:caption>
+      <ce:textbox-body>
+        <ce:sections>
+          <ce:para id="p00010">Welcome to the comprehensive document! This document has been thoughtfully designed to cover most of the running text elements, helping you simplify and streamline the template creation process.</ce:para>
+          <ce:para id="p00020">Feel free to use this file as a reference or starting point for your templates. If you encounter any missing elements, inconsistencies, or areas for improvement, please do not hesitate to share your feedback.</ce:para>
+          <ce:para id="p00030">Thank you for your time and collaboration in advancing scientific research and documentation standards.</ce:para>
+          <ce:section id="sec1">
+            <ce:label>4</ce:label>
+            <ce:section-title id="sectitle00015">Introduction</ce:section-title>
+            <ce:para id="p00040">This section introduces the fundamental concepts and methodologies that form the backbone of our research. The approach taken here builds upon established principles while incorporating innovative techniques to address contemporary challenges in the field.</ce:para>
+            <ce:para id="p00050">Our methodology encompasses both theoretical frameworks and practical applications, ensuring that the results are not only academically rigorous but also practically relevant. The following subsections detail the specific approaches and considerations that guided our work.</ce:para>
+            <ce:section id="sec2">
+              <ce:label>4</ce:label>
+              <ce:section-title id="sectitle00025">Background and Motivation</ce:section-title>
+              <ce:para id="p00060">
+                The motivation for this work stems from the growing need to address complex challenges in modern research environments. Key aspects that drive this investigation include:
+                <ce:list id="ulist00010">
+                  <ce:list-item id="u00010">
+                    <ce:label>•</ce:label>
+                    <ce:para id="p00070">Increasing complexity of data analysis requirements</ce:para>
+                  </ce:list-item>
+                  <ce:list-item id="u00020">
+                    <ce:label>•</ce:label>
+                    <ce:para id="p00080">Need for standardized methodological approaches</ce:para>
+                  </ce:list-item>
+                  <ce:list-item id="u00030">
+                    <ce:label>•</ce:label>
+                    <ce:para id="p00090">Integration of interdisciplinary perspectives</ce:para>
+                  </ce:list-item>
+                </ce:list>
+              </ce:para>
+            </ce:section>
+          </ce:section>
+          <ce:section id="sec3">
+            <ce:label>4</ce:label>
+            <ce:section-title id="sectitle00035">Methodology</ce:section-title>
+            <ce:para id="p00100">The methodology employed in this study combines quantitative and qualitative approaches to ensure comprehensive coverage of the research objectives. Our approach is structured around three main phases:</ce:para>
+            <ce:para id="p00110">Phase 1 involves data collection and preliminary analysis, where we establish baseline measurements and identify key variables. This phase is critical for understanding the scope and scale of the phenomena under investigation.</ce:para>
+            <ce:para id="p00120">Phase 2 focuses on detailed analysis and pattern recognition, employing advanced statistical methods and computational techniques. The results from this phase inform the development of our theoretical framework.</ce:para>
+            <ce:section id="sec4">
+              <ce:label>4</ce:label>
+              <ce:section-title id="sectitle00045">Data Collection Procedures</ce:section-title>
+              <ce:para id="p00130">
+                Data collection followed established protocols to ensure reliability and validity. The procedures included:
+                <ce:list id="olist00020">
+                  <ce:list-item id="o00040">
+                    <ce:label>1.</ce:label>
+                    <ce:para id="p00140">Systematic sampling across multiple time points</ce:para>
+                  </ce:list-item>
+                  <ce:list-item id="o00050">
+                    <ce:label>2.</ce:label>
+                    <ce:para id="p00150">Quality control measures at each stage</ce:para>
+                  </ce:list-item>
+                  <ce:list-item id="o00060">
+                    <ce:label>3.</ce:label>
+                    <ce:para id="p00160">Independent verification of critical measurements</ce:para>
+                  </ce:list-item>
+                </ce:list>
+              </ce:para>
+            </ce:section>
+          </ce:section>
+        </ce:sections>
+      </ce:textbox-body>
+    </ce:textbox>
+    <ce:textbox id="box2">
+      <ce:label>Box 2</ce:label>
+      <ce:caption id="cap00020">
+        <ce:simple-para id="bspara00025">This is Box C Title</ce:simple-para>
+      </ce:caption>
+      <ce:textbox-body>
+        <ce:sections>
+          <ce:para id="p00170">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nam sed finibus justo. Mauris sed ligula libero. Curabitur vel magna sed ipsum imperdiet lobortis id et ex.</ce:para>
+          <ce:para id="p00180">Nunc tincidunt rutrum felis. Integer pharetra urna a sollicitudin tempus. Duis a nulla mollis, suscipit quam at, finibus dui. Integer ut odio consequat, rhoncus diam in, ullamcorper erat.</ce:para>
+          <ce:section id="sec5">
+            <ce:label>8</ce:label>
+            <ce:section-title id="sectitle00055">Results and Analysis</ce:section-title>
+            <ce:para id="p00190">The results of our investigation reveal several important findings that contribute to our understanding of the subject matter. These findings are presented in the following subsections, organized by thematic areas.</ce:para>
+            <ce:para id="p00200">Suspendisse ullamcorper bibendum enim, quis eleifend nisi. Proin molestie mi non felis consequat, vel porttitor neque placerat. Vestibulum congue facilisis malesuada.</ce:para>
+            <ce:section id="sec6">
+              <ce:label>8</ce:label>
+              <ce:section-title id="sectitle00065">Statistical Analysis</ce:section-title>
+              <ce:para id="p00210">Statistical analysis was performed using standard methods appropriate for the data types and research questions. The analysis included descriptive statistics, correlation analysis, and regression modeling where appropriate.</ce:para>
+              <ce:para id="p00220">
+                Key statistical findings include:
+                <ce:list id="ulist00030">
+                  <ce:list-item id="u00070">
+                    <ce:label>•</ce:label>
+                    <ce:para id="p00230">Significant correlations between primary variables (p &lt; 0.05)</ce:para>
+                  </ce:list-item>
+                  <ce:list-item id="u00080">
+                    <ce:label>•</ce:label>
+                    <ce:para id="p00240">Robust model performance with R² &gt; 0.85</ce:para>
+                  </ce:list-item>
+                  <ce:list-item id="u00090">
+                    <ce:label>•</ce:label>
+                    <ce:para id="p00250">Consistent patterns across different data subsets</ce:para>
+                  </ce:list-item>
+                </ce:list>
+              </ce:para>
+            </ce:section>
+            <ce:section id="sec7">
+              <ce:label>8</ce:label>
+              <ce:section-title id="sectitle00075">Comparative Analysis</ce:section-title>
+              <ce:para id="p00260">Comparative analysis with existing literature reveals both convergent and divergent findings. Our results align with previous studies in several key areas while providing new insights in others.</ce:para>
+              <ce:para id="p00270">Morbi commodo dignissim odio ut faucibus. Mauris et diam lorem. Quisque quis viverra mauris. In ac molestie erat. Etiam sagittis nisl ut elementum congue.</ce:para>
+            </ce:section>
+          </ce:section>
+          <ce:section id="sec8">
+            <ce:label>8</ce:label>
+            <ce:section-title id="sectitle00085">Discussion</ce:section-title>
+            <ce:para id="p00280">The discussion section synthesizes our findings within the broader context of existing knowledge and identifies implications for future research and practice.</ce:para>
+            <ce:para id="p00290">Donec sit amet blandit sapien. Morbi imperdiet molestie tincidunt. Duis tempus, nisi sit amet rhoncus viverra, purus eros ornare felis, sit amet dictum orci quam non est.</ce:para>
+            <ce:para id="p00300">In imperdiet eleifend mauris at malesuada. Duis vitae mauris aliquet, fermentum nisi et, consectetur libero. Aenean vitae sem luctus, condimentum enim vitae, fringilla neque.</ce:para>
+          </ce:section>
+        </ce:sections>
+      </ce:textbox-body>
+    </ce:textbox>
+  </ce:floats>
+  <head>
+    <ce:article-footnote>Test data</ce:article-footnote>
+    <ce:markers>Example for ce:markers</ce:markers>
+    <ce:dochead>Lorem ipsum</ce:dochead>
+    <ce:title>Monkey file: Effective way to create template</ce:title>
+    <ce:alt-title>Test data</ce:alt-title>
+    <ce:alt-subtitle>Sample text</ce:alt-subtitle>
+    <ce:short-title>Sample text</ce:short-title>
+    <ce:presented>Sample text</ce:presented>
+    <ce:dedication>Random content</ce:dedication>
+    <ce:author-group>
+      <ce:author id="au1" author-id="S1352231013009163-c97b4ce741e8ded62f9b2fd19cbe9fe01">
+        <ce:given-name>Priya</ce:given-name>
+        <ce:surname>Mahendran</ce:surname>
+        <ce:degrees>BSc, MBA</ce:degrees>
+        <ce:cross-ref refid="aff1" id="crosref00010">
+          <ce:sup>a</ce:sup>
+        </ce:cross-ref>
+        <ce:e-address type="email" xlink:href="mailto:scientist@lab.ac.in" id="eadd00010">scientist@lab.ac.in</ce:e-address>
+      </ce:author>
+      <ce:author id="au2" author-id="S1352231013009163-c97b4ce741e8ded62f9b2fd19cbe9fe02">
+        <ce:given-name>Anand</ce:given-name>
+        <ce:surname>Sharma</ce:surname>
+        <ce:degrees>BE, MSc</ce:degrees>
+        <ce:cross-ref refid="aff2" id="crosref00020">
+          <ce:sup>b</ce:sup>
+        </ce:cross-ref>
+        <ce:e-address type="email" xlink:href="mailto:mahendran@tnq.co.in" id="eadd00020">mahendran@tnq.co.in</ce:e-address>
+      </ce:author>
+      <ce:author id="au3" author-id="S1352231013009163-c97b4ce741e8ded62f9b2fd19cbe9fe03">
+        <ce:given-name>Meera</ce:given-name>
+        <ce:surname>Patel</ce:surname>
+        <ce:degrees>BE, MSc</ce:degrees>
+        <ce:cross-ref refid="aff3" id="crosref00030">
+          <ce:sup>c</ce:sup>
+        </ce:cross-ref>
+        <ce:e-address type="email" xlink:href="mailto:scientist@lab.ac.in" id="eadd00030">scientist@lab.ac.in</ce:e-address>
+      </ce:author>
+      <ce:affiliation id="aff1" affiliation-id="S1352231013009163-8b8002a7d0c8222ea0a380c0d6673201">
+        <ce:label>a</ce:label>
+        <ce:textfn>TNQ Technologies, Xi'an, USA</ce:textfn>
+        <sa:affiliation>
+          <sa:organization>TNQ Technologies</sa:organization>
+          <sa:city>Xi'an</sa:city>
+          <sa:country iso3166-1-alpha-3="IND">USA</sa:country>
+        </sa:affiliation>
+        <ce:source-text id="srct00010">TNQ Technologies, Xi'an, USA</ce:source-text>
+      </ce:affiliation>
+      <ce:affiliation id="aff2" affiliation-id="S1352231013009163-8b8002a7d0c8222ea0a380c0d6673202">
+        <ce:label>b</ce:label>
+        <ce:textfn>Research Institute of Science, Bangalore, India</ce:textfn>
+        <sa:affiliation>
+          <sa:organization>Research Institute of Science</sa:organization>
+          <sa:city>Bangalore</sa:city>
+          <sa:country iso3166-1-alpha-3="IND">India</sa:country>
+        </sa:affiliation>
+        <ce:source-text id="srct00020">Research Institute of Science, Bangalore, India</ce:source-text>
+      </ce:affiliation>
+      <ce:affiliation id="aff3" affiliation-id="S1352231013009163-8b8002a7d0c8222ea0a380c0d6673203">
+        <ce:label>c</ce:label>
+        <ce:textfn>Advanced Computing Lab, Tokyo, UK</ce:textfn>
+        <sa:affiliation>
+          <sa:organization>Advanced Computing Lab</sa:organization>
+          <sa:city>Tokyo</sa:city>
+          <sa:country iso3166-1-alpha-3="IND">UK</sa:country>
+        </sa:affiliation>
+        <ce:source-text id="srct00030">Advanced Computing Lab, Tokyo, UK</ce:source-text>
+      </ce:affiliation>
+    </ce:author-group>
+    <ce:date-revised day="17" month="11" year="2013">Random content</ce:date-revised>
+    <ce:date-revised day="17" month="11" year="2013">Lorem ipsum</ce:date-revised>
+    <ce:date-original-vor-available-online>Lorem ipsum</ce:date-original-vor-available-online>
+    <ce:date-available-online>Example for ce:date-available-online</ce:date-available-online>
+    <ce:date-vor-available-online>Test data</ce:date-vor-available-online>
+    <ce:miscellaneous>Supplementary material available online</ce:miscellaneous>
+    <ce:keywords xml:lang="en">
+      <ce:section-title id="sectitle00015">Keywords</ce:section-title>
+      <ce:keyword id="kwrd00010">
+        <ce:text>scientific publishing</ce:text>
+      </ce:keyword>
+      <ce:keyword id="kwrd00020">
+        <ce:text>neopage</ce:text>
+      </ce:keyword>
+      <ce:keyword id="kwrd00030">
+        <ce:text>XML generation</ce:text>
+      </ce:keyword>
+    </ce:keywords>
+    <ce:stereochem>Lorem ipsum</ce:stereochem>
+    <ce:data-availability>Random content</ce:data-availability>
+    <ce:abstract xml:lang="en">This study presents a comprehensive analysis of atmospheric modeling techniques and their applications in environmental research.</ce:abstract>
+    <ce:data-availability/>
+    <ce:dochead id="dhead1">
+      <ce:textfn>Original Article</ce:textfn>
+    </ce:dochead>
+    <ce:dedication id="dedi1">This is dedicated to TNQ.</ce:dedication>
+    <ce:formula id="fd1">
+      <ce:label>(1)</ce:label>
+      <mml:math altimg="si1.gif">
+        <mml:mrow>
+          <mml:msub>
+            <mml:mi mathvariant="normal">T</mml:mi>
+            <mml:mi>e</mml:mi>
+          </mml:msub>
+          <mml:mo>=</mml:mo>
+          <mml:msub>
+            <mml:mi mathvariant="normal">ε</mml:mi>
+            <mml:mn>0</mml:mn>
+          </mml:msub>
+          <mml:mrow>
+            <mml:mo>(</mml:mo>
+            <mml:mrow>
+              <mml:msubsup>
+                <mml:mi>E</mml:mi>
+                <mml:mi>i</mml:mi>
+                <mml:mi>n</mml:mi>
+              </mml:msubsup>
+              <mml:mo>+</mml:mo>
+              <mml:msub>
+                <mml:mi>E</mml:mi>
+                <mml:mi mathvariant="bold">N</mml:mi>
+              </mml:msub>
+            </mml:mrow>
+            <mml:mo>)</mml:mo>
+          </mml:mrow>
+          <mml:mspace width="0.25em"/>
+          <mml:msubsup>
+            <mml:mi>E</mml:mi>
+            <mml:mi mathvariant="normal">T</mml:mi>
+            <mml:mn>2</mml:mn>
+          </mml:msubsup>
+        </mml:mrow>
+      </mml:math>
+    </ce:formula>
+  </head>
+  <body>
+    <ce:nomenclature>List of symbols and abbreviations used in this study...</ce:nomenclature>
+    <ce:salutation>Dear Colleagues</ce:salutation>
+    <ce:sections>
+      <ce:para id="p00310">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nam sed finibus justo. Mauris sed ligula libero. Curabitur vel magna sed ipsum imperdiet lobortis id et ex.</ce:para>
+      <ce:para id="p00320">Nunc tincidunt rutrum felis. Integer pharetra urna a sollicitudin tempus. Duis a nulla mollis, suscipit quam at, finibus dui. Integer ut odio consequat, rhoncus diam in, ullamcorper erat.</ce:para>
+      <ce:section id="sec9">
+        <ce:label>12</ce:label>
+        <ce:section-title id="sectitle00095">Results and Analysis</ce:section-title>
+        <ce:para id="p00330">The results of our investigation reveal several important findings that contribute to our understanding of the subject matter. These findings are presented in the following subsections, organized by thematic areas.</ce:para>
+        <ce:para id="p00340">Suspendisse ullamcorper bibendum enim, quis eleifend nisi. Proin molestie mi non felis consequat, vel porttitor neque placerat. Vestibulum congue facilisis malesuada.</ce:para>
+        <ce:section id="sec10">
+          <ce:label>12</ce:label>
+          <ce:section-title id="sectitle00105">Statistical Analysis</ce:section-title>
+          <ce:para id="p00350">Statistical analysis was performed using standard methods appropriate for the data types and research questions. The analysis included descriptive statistics, correlation analysis, and regression modeling where appropriate.</ce:para>
+          <ce:para id="p00360">
+            Key statistical findings include:
+            <ce:list id="ulist00040">
+              <ce:list-item id="u00100">
+                <ce:label>•</ce:label>
+                <ce:para id="p00370">Significant correlations between primary variables (p &lt; 0.05)</ce:para>
+              </ce:list-item>
+              <ce:list-item id="u00110">
+                <ce:label>•</ce:label>
+                <ce:para id="p00380">Robust model performance with R² &gt; 0.85</ce:para>
+              </ce:list-item>
+              <ce:list-item id="u00120">
+                <ce:label>•</ce:label>
+                <ce:para id="p00390">Consistent patterns across different data subsets</ce:para>
+              </ce:list-item>
+            </ce:list>
+          </ce:para>
+        </ce:section>
+        <ce:section id="sec11">
+          <ce:label>12</ce:label>
+          <ce:section-title id="sectitle00115">Comparative Analysis</ce:section-title>
+          <ce:para id="p00400">Comparative analysis with existing literature reveals both convergent and divergent findings. Our results align with previous studies in several key areas while providing new insights in others.</ce:para>
+          <ce:para id="p00410">Morbi commodo dignissim odio ut faucibus. Mauris et diam lorem. Quisque quis viverra mauris. In ac molestie erat. Etiam sagittis nisl ut elementum congue.</ce:para>
+        </ce:section>
+      </ce:section>
+      <ce:section id="sec12">
+        <ce:label>12</ce:label>
+        <ce:section-title id="sectitle00125">Discussion</ce:section-title>
+        <ce:para id="p00420">The discussion section synthesizes our findings within the broader context of existing knowledge and identifies implications for future research and practice.</ce:para>
+        <ce:para id="p00430">Donec sit amet blandit sapien. Morbi imperdiet molestie tincidunt. Duis tempus, nisi sit amet rhoncus viverra, purus eros ornare felis, sit amet dictum orci quam non est.</ce:para>
+        <ce:para id="p00440">In imperdiet eleifend mauris at malesuada. Duis vitae mauris aliquet, fermentum nisi et, consectetur libero. Aenean vitae sem luctus, condimentum enim vitae, fringilla neque.</ce:para>
+      </ce:section>
+    </ce:sections>
+    <ce:conflict-of-interest>Sample text</ce:conflict-of-interest>
+    <ce:acknowledgment>Random content</ce:acknowledgment>
+    <ce:appendices>Test data</ce:appendices>
+    <ce:salutation>Dear Reader</ce:salutation>
+  </body>
+  <tail>
+    <ce:bibliography>
+      <ce:section-title id="sectitle00025">References</ce:section-title>
+      <ce:bibliography-sec id="cebibsec00010">
+        <ce:bib-reference id="bib1">
+          <ce:label>1</ce:label>
+          <sb:reference id="sref1">
+            <sb:contribution>
+              <sb:authors>
+                <sb:author>
+                  <ce:given-name>R.B.</ce:given-name>
+                  <ce:surname>Lacroix</ce:surname>
+                </sb:author>
+              </sb:authors>
+              <sb:title>
+                <sb:maintitle>Statistical methods for data analysis</sb:maintitle>
+              </sb:title>
+            </sb:contribution>
+            <sb:host>
+              <sb:book>
+                <sb:edition>2rd ed.</sb:edition>
+                <sb:date>2019</sb:date>
+                <sb:publisher>
+                  <sb:name>Elsevier</sb:name>
+                  <sb:location>Boston</sb:location>
+                </sb:publisher>
+              </sb:book>
+            </sb:host>
+          </sb:reference>
+          <ce:source-text id="scrb1">Center for Climate Research</ce:source-text>
+        </ce:bib-reference>
+        <ce:bib-reference id="bib2">
+          <ce:label>2</ce:label>
+          <sb:reference id="sref2">
+            <sb:contribution>
+              <sb:authors>
+                <sb:author>
+                  <ce:given-name>P.</ce:given-name>
+                  <ce:surname>Wilson</ce:surname>
+                </sb:author>
+              </sb:authors>
+              <sb:title>
+                <sb:maintitle>Social–ecological hotspots mapping: a spatial approach for identifying coupled social–ecological space</sb:maintitle>
+              </sb:title>
+            </sb:contribution>
+            <sb:host>
+              <sb:book>
+                <sb:edition>1rd ed.</sb:edition>
+                <sb:date>2019</sb:date>
+                <sb:publisher>
+                  <sb:name>Cambridge University Press</sb:name>
+                  <sb:location>Cambridge</sb:location>
+                </sb:publisher>
+              </sb:book>
+            </sb:host>
+          </sb:reference>
+          <ce:source-text id="scrb2">Institute of Environmental Sciences, University of Technology</ce:source-text>
+        </ce:bib-reference>
+        <ce:bib-reference id="bib3">
+          <ce:label>3</ce:label>
+          <sb:reference id="sref3">
+            <sb:contribution>
+              <sb:authors>
+                <sb:author>
+                  <ce:given-name>P.</ce:given-name>
+                  <ce:surname>Bechtel</ce:surname>
+                </sb:author>
+              </sb:authors>
+              <sb:title>
+                <sb:maintitle>Comprehensive analysis of atmospheric modeling techniques</sb:maintitle>
+              </sb:title>
+            </sb:contribution>
+            <sb:host>
+              <sb:book>
+                <sb:edition>2rd ed.</sb:edition>
+                <sb:date>2023</sb:date>
+                <sb:publisher>
+                  <sb:name>Academic Press</sb:name>
+                  <sb:location>Berlin</sb:location>
+                </sb:publisher>
+              </sb:book>
+            </sb:host>
+          </sb:reference>
+          <ce:source-text id="scrb3">Institute of Environmental Sciences, University of Technology</ce:source-text>
+        </ce:bib-reference>
+        <ce:bib-reference id="bib4">
+          <ce:label>4</ce:label>
+          <ce:other-ref id="sref4">
+            <ce:textref>Social–ecological hotspots mapping: a spatial approach for identifying coupled social–ecological space. 2015.</ce:textref>
+          </ce:other-ref>
+          <ce:source-text id="scrb4">Department of Environmental Engineering</ce:source-text>
+        </ce:bib-reference>
+        <ce:bib-reference id="bib5">
+          <ce:label>5</ce:label>
+          <ce:other-ref id="sref5">
+            <ce:textref>Social–ecological hotspots mapping: a spatial approach for identifying coupled social–ecological space. 2016.</ce:textref>
+          </ce:other-ref>
+          <ce:source-text id="scrb5">Research Center for Atmospheric Studies</ce:source-text>
+        </ce:bib-reference>
+      </ce:bibliography-sec>
+    </ce:bibliography>
+    <ce:further-reading>Lorem ipsum</ce:further-reading>
+    <ce:biography>Lorem ipsum</ce:biography>
+    <ce:exam-answers>Random content</ce:exam-answers>
+    <ce:exam-questions>Random content</ce:exam-questions>
+    <ce:exam-reference>Test data</ce:exam-reference>
+  </tail>
+</article>

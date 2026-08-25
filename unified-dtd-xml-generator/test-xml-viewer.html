@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>XML Browser Test</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            margin: 20px;
+            background-color: #f5f5f5;
+        }
+        h1 {
+            color: #333;
+        }
+        .container {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        .button-group {
+            margin-bottom: 20px;
+        }
+        button {
+            background-color: #0078d4;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            margin-right: 10px;
+            font-size: 14px;
+        }
+        button:hover {
+            background-color: #106ebe;
+        }
+        #xmlContainer {
+            background-color: #fafafa;
+            border: 1px solid #ddd;
+            padding: 15px;
+            border-radius: 4px;
+            max-height: 700px;
+            overflow: auto;
+            white-space: pre-wrap;
+            word-wrap: break-word;
+            font-family: 'Courier New', monospace;
+            font-size: 12px;
+            line-height: 1.5;
+        }
+        .file-link {
+            color: #0078d4;
+            cursor: pointer;
+            text-decoration: underline;
+            margin: 5px 10px 5px 0;
+            display: inline-block;
+        }
+        .file-link:hover {
+            color: #106ebe;
+        }
+        .status {
+            padding: 10px;
+            margin: 10px 0;
+            border-radius: 4px;
+        }
+        .status.success {
+            background-color: #e6ffed;
+            color: #0d5d2f;
+            border: 1px solid #1a9f45;
+        }
+        .status.error {
+            background-color: #ffebee;
+            color: #5d1a1a;
+            border: 1px solid #c41c3b;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🔍 XML File Viewer</h1>
+        
+        <div class="button-group">
+            <h3>Test Files:</h3>
+            <div class="file-link" onclick="loadFile('./output/si570/si570-test-1.xml')">si570-test-1.xml</div>
+            <div class="file-link" onclick="loadFile('./output/book570/book570-test-1.xml')">book570-test-1.xml</div>
+            <div class="file-link" onclick="loadFile('./output/art570/art570-test-1.xml')">art570-test-1.xml</div>
+        </div>
+
+        <div id="status"></div>
+        
+        <h3>File Content:</h3>
+        <div id="xmlContainer">Select a file to view...</div>
+    </div>
+
+    <script>
+        function showStatus(message, isError = false) {
+            const statusEl = document.getElementById('status');
+            statusEl.className = 'status ' + (isError ? 'error' : 'success');
+            statusEl.textContent = message;
+        }
+
+        function loadFile(filePath) {
+            fetch(filePath)
+                .then(response => {
+                    if (!response.ok) throw new Error('File not found: ' + filePath);
+                    return response.text();
+                })
+                .then(xmlContent => {
+                    try {
+                        // Try to parse as XML to validate
+                        const parser = new DOMParser();
+                        const xmlDoc = parser.parseFromString(xmlContent, 'application/xml');
+                        
+                        if (xmlDoc.getElementsByTagName('parsererror').length > 0) {
+                            showStatus('❌ XML Parse Error: ' + xmlDoc.getElementsByTagName('parsererror')[0].textContent, true);
+                            return;
+                        }
+                        
+                        // Count elements
+                        const allElements = xmlDoc.getElementsByTagName('*');
+                        showStatus(`✅ Success! File loaded with ${allElements.length} elements`);
+                        
+                        // Pretty print the XML
+                        const formatted = prettyPrintXML(xmlContent);
+                        document.getElementById('xmlContainer').textContent = formatted;
+                    } catch (error) {
+                        showStatus('❌ Error: ' + error.message, true);
+                    }
+                })
+                .catch(error => {
+                    showStatus('❌ Failed to load file: ' + error.message, true);
+                });
+        }
+
+        function prettyPrintXML(xml) {
+            let formatted = '';
+            let indent = 0;
+            const lines = xml.split(/>\s*</);
+            
+            for (let i = 0; i < lines.length; i++) {
+                let line = lines[i].trim();
+                if (!line) continue;
+                
+                // Check if it's a closing tag
+                if (line.match(/^\//) || !line.match(/^[^<]/)) {
+                    indent--;
+                }
+                
+                if (indent < 0) indent = 0;
+                
+                // Add the line
+                formatted += '  '.repeat(indent);
+                if (i === 0) {
+                    formatted += '<' + line + '>\n';
+                } else if (i === lines.length - 1) {
+                    formatted += '<' + line + '>';
+                } else {
+                    formatted += '<' + line + '>\n';
+                }
+                
+                // Check if it's an opening tag
+                if (!line.match(/^\//) && !line.match(/\/$/) && !line.match(/\s*$/)) {
+                    indent++;
+                }
+            }
+            
+            return formatted;
+        }
+
+        // Load first file on page load
+        window.addEventListener('load', function() {
+            loadFile('./output/si570/si570-test-1.xml');
+        });
+    </script>
+</body>
+</html>

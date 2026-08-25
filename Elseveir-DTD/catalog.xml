@@ -1,0 +1,304 @@
+<?xml version="1.0" encoding="iso-8859-1" ?>
+<catalog xmlns="urn:oasis:names:tc:entity:xmlns:xml:catalog"
+         prefer="public">
+
+<group>
+<!-- == Fingerprint DTD ==========================================
+<public publicId="-//ES//DTD fingerprints DTD version 1.0//EN//XML"
+        uri="fingerprints.dtd"/>-->
+
+<!-- == EHS book DTD =============================================
+<public publicId="-//ES//DTD ehs book DTD version 5.1.0//EN//XML" 
+        uri="ehs_book510.dtd"/>
+<public publicId="-//ES//DTD ehs book DTD version 5.1.1//EN//XML"  
+        uri="ehs_book511.dtd"/>-->
+
+<!-- == Serial Issue DTD ========================================= -->
+<public publicId="-//ES//DTD serials issue DTD version 5.1.0//EN//XML" 
+        uri="Issue/issue510/si510.dtd"/>
+<public publicId="-//ES//DTD serials issue DTD version 5.2.0//EN//XML" 
+        uri="Issue/issue520/si520.dtd"/>
+<public publicId="-//ES//DTD serials issue DTD version 5.4.0//EN//XML" 
+        uri="Issue/issue540/si540.dtd"/>
+<public publicId="-//ES//DTD serials issue DTD version 5.5.0//EN//XML"
+        uri="Issue/issue550/si550.dtd"/>
+<public publicId="-//ES//DTD serials issue DTD version 5.6.0//EN//XML"
+        uri="Issue/issue560/si560.dtd"/>
+<public publicId="-//ES//DTD serials issue DTD version 5.7.0//EN//XML"
+        uri="Issue/issue570/si570.dtd"/>
+        
+<!-- == Book DTD ================================================= -->
+<public publicId="-//ES//DTD book DTD version 5.2.0//EN//XML" 
+        uri="BK XML DTD/book520/book520.dtd"/>
+<public publicId="-//ES//DTD book DTD version 5.2.1//EN//XML" 
+        uri="BK XML DTD/book520/book521.dtd"/>
+<public publicId="-//ES//DTD book DTD version 5.3.0//EN//XML" 
+        uri="BK XML DTD/book530/book530.dtd"/>
+<public publicId="-//ES//DTD book DTD version 5.3.1//EN//XML" 
+        uri="BK XML DTD/book530/book531.dtd"/>
+<public publicId="-//ES//DTD book DTD version 5.4.0//EN//XML" 
+        uri="BK XML DTD/book540/book540.dtd"/>
+<public publicId="-//ES//DTD book DTD version 5.5.0//EN//XML"
+        uri="BK XML DTD/book550/book550.dtd"/>
+<public publicId="-//ES//DTD book DTD version 5.6.0//EN//XML"
+        uri="BK XML DTD/book560/book560.dtd"/>
+<public publicId="-//ES//DTD book DTD version 5.7.0//EN//XML"
+        uri="BK XML DTD/book570/book570.dtd"/>
+        
+<!-- == Book-metadata500 DTD ====================================== -->
+<public publicId="-//ES//DTD book-metadata DTD version 5.0.0//EN//XML"
+        uri="BK XML DTD/book-metadata500/book-metadata500.dtd"/>
+<public publicId="-//ES//DTD book-metadata DTD version 5.0.1//EN//XML"
+        uri="BK XML DTD/book-metadata500/book-metadata501.dtd"/>
+
+<!-- == book-epub500 DTD ========================================== -->
+<public publicId="-//ES//DTD book-epub DTD version 5.0.0//EN//XML"
+        uri="BK XML DTD/book-epub500/book-epub500.dtd"/>
+
+<!-- == JA DTD =================================================== -->
+<public publicId="-//ES//DTD journal article DTD version 4.5.2//EN//XML"
+        uri="JA XML DTD/art450/art452.dtd"/>		
+<public publicId="-//ES//DTD journal article DTD version 5.0.1//EN//XML"
+        uri="JA XML DTD/art500/art501.dtd"/>
+<public publicId="-//ES//DTD journal article DTD version 5.0.2//EN//XML"
+        uri="JA XML DTD/art500/art502.dtd"/>
+<public publicId="-//ES//DTD journal article DTD version 5.1.0//EN//XML"
+        uri="JA XML DTD/art510/art510.dtd"/>
+<public publicId="-//ES//DTD journal article DTD version 5.2.0//EN//XML"
+        uri="JA XML DTD/art520/art520.dtd"/>
+<public publicId="-//ES//DTD journal article DTD version 5.4.0//EN//XML"
+        uri="JA XML DTD/art540/art540.dtd"/>
+<public publicId="-//ES//DTD journal article DTD version 5.5.0//EN//XML"
+        uri="JA XML DTD/art550/art550.dtd"/>        
+<public publicId="-//ES//DTD journal article DTD version 5.6.0//EN//XML"
+        uri="JA XML DTD/art560/art560.dtd"/>
+<public publicId="-//ES//DTD journal article DTD version 5.7.0//EN//XML"
+        uri="JA XML DTD/art570/art570.dtd"/>
+        
+<!-- == MRW DTD ===================================================
+<public publicId="-//ES//DTD major reference works DTD version 5.0.0//EN//XML"
+        uri="mrw500.dtd"/> -->
+	
+<!-- == CEP DTD =================================================== -->
+<public publicId="-//ES//ELEMENTS common element pool version 1.1.0//EN//XML"
+        uri="CEP XML DTD/cep110/common110.ent"/>
+<public publicId="-//ES//ELEMENTS common element pool version 1.1.0.1//EN//XML"
+        uri="CEP XML DTD/cep110/common110_1.ent"/>
+<public publicId="-//ES//ELEMENTS common element pool version 1.1.1//EN//XML"
+        uri="CEP XML DTD/cep110/common111.ent"/>
+<public publicId="-//ES//ELEMENTS common element pool version 1.1.2//EN//XML"
+        uri="CEP XML DTD/cep110/common112.ent"/>
+<public publicId="-//ES//ELEMENTS common element pool version 1.1.3//EN//XML"
+        uri="CEP XML DTD/cep110/common113.ent"/>
+<public publicId="-//ES//ELEMENTS common element pool version 1.1.4//EN//XML"
+        uri="CEP XML DTD/cep110/common114.ent"/>
+<public publicId="-//ES//ELEMENTS common element pool version 1.1.5//EN//XML"
+        uri="CEP XML DTD/cep110/common115.ent"/>
+<public publicId="-//ES//ELEMENTS common element pool version 1.1.6//EN//XML"
+        uri="CEP XML DTD/cep110/common116.ent"/>
+<public publicId="-//ES//ELEMENTS common element pool version 1.2.0//EN//XML"
+        uri="CEP XML DTD/cep120/common120.ent"/>
+<public publicId="-//ES//ELEMENTS common element pool version 1.4.0//EN//XML"
+        uri="CEP XML DTD/cep140/common140.ent"/>    
+<public publicId="-//ES//ELEMENTS common element pool version 1.5.0//EN//XML"
+        uri="CEP XML DTD/cep150/common150.ent"/>
+<public publicId="-//ES//ELEMENTS common element pool version 1.6.0//EN//XML"
+        uri="CEP XML DTD/cep160/common160.ent"/>
+<public publicId="-//ES//ELEMENTS common element pool version 1.7.0//EN//XML"
+        uri="CEP XML DTD/cep170/common170.ent"/>
+
+<!-- == enhancement-fragment500 DTD =============================== -->
+<public publicId="-//ES//DTD enhancement-fragment DTD version 5.0.0//EN//XML"
+        uri="Enhancement Fragment/enhancement-fragment500.dtd"/>
+
+<!-- == PageBreak DTD ============================================= -->
+<public publicId="-//ES//DTD pagebreak DTD version 5.0.0//EN//XML"
+        uri="Pagebreak/pagebreak500.dtd"/>
+        
+<public publicId="-//ES//DTD structured bibliographical reference DTD version 5.6.0//EN//XML"
+        uri="CEP XML DTD/cep160/ce-bib-reference160.dtd"/>
+<public publicId="-//ES//DTD structured bibliographical reference DTD version 5.7.0//EN//XML"
+        uri="CEP XML DTD/cep170/ce-bib-reference170.dtd"/>		
+<!-- == mathml2-mod-ES =========================================== -->
+<!--<public publicId="-//W3C//DTD MathML 2.0 Mod ES//EN"
+        uri="CEP XML DTD/cep110/mathml2-mod-ES-strict.dtd"/>-->
+<public publicId="-//ES//ENTITIES extra entities 1.0.0//EN" 
+        uri="CEP XML DTD/cep100/ESextra.ent"/>
+<public publicId="-//W3C//DTD MathML 2.0 Mod ES//EN" 
+        uri="CEP XML DTD/cep150/mathml2-mod-ES.dtd"/>
+<public publicId="-//W3C//ENTITIES MathML 2.0 Qualified Names 1.0//EN" 
+        uri="CEP XML DTD/cep150/mathml2-qname-1.mod"/>
+<public publicId="-//W3C//ENTITIES Extra for MathML 2.0//EN"
+        uri="CEP XML DTD/cep150/mathml/mmlextra.ent"/>
+<public publicId="-//W3C//ENTITIES Aiases for MathML 2.0//EN"
+        uri="CEP XML DTD/cep150/mathml/mmlalias.ent"/>
+
+<!-- == mathml3-mod-ES =========================================== -->
+<!--<public publicId="-//W3C//DTD MathML 3.0//EN" uri="cep160/mathml3.dtd"/>-->
+<public publicId="-//W3C//DTD MathML 3.0 Mod ES//EN" 
+        uri="CEP XML DTD/cep160/mathml3-mod-ES.dtd"/>
+<!--<public publicId="-//W3C//ENTITIES MathML 3.0 Qualified Names 1.0//EN" 
+        uri="CEP XML DTD/cep160/mathml3-qname.mod"/>-->
+        
+        
+<!-- == CALS table model ========================================= -->
+<public publicId="-//OASIS//DTD XML Exchange Table Model 19990315//EN"
+        uri="CEP XML DTD/cep150/soextblx.dtd"/>
+	
+<!-- == Entity sets from ISO Technical Report 9573-13 ============ -->
+<public publicId="-//W3C//ENTITIES Added Math Symbols: Arrow Relations for MathML 2.0//EN"
+        uri="CEP XML DTD/cep150/iso9573-13/isoamsa.ent"/>
+<public publicId="-//W3C//ENTITIES Added Math Symbols: Binary Operators for MathML 2.0//EN"
+        uri="CEP XML DTD/cep150/iso9573-13/isoamsb.ent"/>
+<public publicId="-//W3C//ENTITIES Added Math Symbols: Delimiters for MathML 2.0//EN"
+        uri="CEP XML DTD/cep150/iso9573-13/isoamsc.ent"/>
+<public publicId="-//W3C//ENTITIES Added Math Symbols: Negated Relations for MathML 2.0//EN"
+        uri="CEP XML DTD/cep150/iso9573-13/isoamsn.ent"/>
+<public publicId="-//W3C//ENTITIES Added Math Symbols: Ordinary for MathML 2.0//EN"
+        uri="CEP XML DTD/cep150/iso9573-13/isoamso.ent"/>
+<public publicId="-//W3C//ENTITIES Added Math Symbols: Relations for MathML 2.0//EN"
+        uri="CEP XML DTD/cep150/iso9573-13/isoamsr.ent"/>
+<public publicId="-//W3C//ENTITIES Greek Symbols for MathML 2.0//EN"
+        uri="CEP XML DTD/cep150/iso9573-13/isogrk3.ent"/>
+<public publicId="-//W3C//ENTITIES Math Alphabets: Fraktur for MathML 2.0//EN"
+        uri="CEP XML DTD/cep150/iso9573-13/isomfrk.ent"/>
+<public publicId="-//W3C//ENTITIES Math Alphabets: Open Face for MathML 2.0//EN"
+        uri="CEP XML DTD/cep150/iso9573-13/isomopf.ent"/>
+<public publicId="-//W3C//ENTITIES Math Alphabets: Script for MathML 2.0//EN"
+        uri="CEP XML DTD/cep150/iso9573-13/isomscr.ent"/>
+<public publicId="-//W3C//ENTITIES General Technical for MathML 2.0//EN"
+        uri="CEP XML DTD/cep150/iso9573-13/isotech.ent"/>
+
+<!-- == Entity sets from informative annex to ISO 8879:1986 (SGML)  -->
+<public publicId="-//W3C//ENTITIES Box and Line Drawing for MathML 2.0//EN"
+        uri="CEP XML DTD/cep150/iso8879/isobox.ent"/>
+<public publicId="-//W3C//ENTITIES Russian Cyrillic for MathML 2.0//EN"
+        uri="CEP XML DTD/cep150/iso8879/isocyr1.ent"/>
+<public publicId="-//W3C//ENTITIES Non-Russian Cyrillic for MathML 2.0//EN"
+        uri="CEP XML DTD/cep150/iso8879/isocyr2.ent"/>
+<public publicId="-//W3C//ENTITIES Diacritical Marks for MathML 2.0//EN"
+        uri="CEP XML DTD/cep150/iso8879/isodia.ent"/>
+<public publicId="-//W3C//ENTITIES Added Latin 1 for MathML 2.0//EN"
+        uri="CEP XML DTD/cep150/iso8879/isolat1.ent"/>
+<public publicId="-//W3C//ENTITIES Added Latin 2 for MathML 2.0//EN"
+        uri="CEP XML DTD/cep150/iso8879/isolat2.ent"/>
+<public publicId="-//W3C//ENTITIES Numeric and Special Graphic for MathML 2.0//EN"
+        uri="CEP XML DTD/cep150/iso8879/isonum.ent"/>
+<public publicId="-//W3C//ENTITIES Publishing for MathML 2.0//EN"
+        uri="CEP XML DTD/cep150/iso8879/isopub.ent"/>
+</group>
+
+<group>
+<!-- ......................... Pagelayout Schema .................. -->
+<system systemId="http://www.elsevier.com/xml/schema/pagelayout/pagelayout-1/pagelayout-comments.xsd" 
+        uri="pagelayout/pagelayout-1.0/pagelayout-comments.xsd"/>
+</group>
+
+<!-- .......................... GRANT 2.0 START ...................-->
+<group>
+<system systemId="http://www.elsevier.com/xml/schema/grant/grant-2.0/awards20.xsd" uri="Grant/grant20/awards20.xsd"/>
+<systemSuffix systemIdSuffix="awards20.xsd" uri="Grant/grant20/awards20.xsd"/>
+<system systemId="http://www.elsevier.com/xml/schema/grant/grant-2.0/fundingbodies20.xsd" uri="Grant/grant20/fundingBodies20.xsd"/>
+<systemSuffix systemIdSuffix="fundingbodies20.xsd" uri="Grant/grant20/fundingBodies20.xsd"/>
+<system systemId="http://www.elsevier.com/xml/schema/grant/grant-2.0/opportunities20.xsd" uri="Grant/grant20/opportunities20.xsd"/>
+<systemSuffix systemIdSuffix="opportunities20.xsd" uri="Grant/grant20/opportunities20.xsd"/>
+<system systemId="http://www.elsevier.com/xml/schema/grant/grant-2.0/programs20.xsd" uri="Grant/grant20/programs20.xsd"/>
+<systemSuffix systemIdSuffix="programs20.xsd" uri="Grant/grant20/programs20.xsd"/>
+</group>
+<!--................... GRANT 2.0 END ...................-->
+
+<!-- .......................... GRANT 3.0 START ...................-->
+<group>
+<system systemId="http://www.elsevier.com/xml/schema/grant/grant-3.0/awards30.xsd" uri="Grant/grant30/awards30.xsd"/>
+<systemSuffix systemIdSuffix="awards30.xsd" uri="Grant/grant30/awards30.xsd"/>
+<system systemId="http://www.elsevier.com/xml/schema/grant/grant-3.0/fundingbodies30.xsd" uri="Grant/grant30/fundingBodies30.xsd"/>
+<systemSuffix systemIdSuffix="fundingbodies30.xsd" uri="Grant/grant30/fundingBodies30.xsd"/>
+<system systemId="http://www.elsevier.com/xml/schema/grant/grant-3.0/opportunities30.xsd" uri="Grant/grant30/opportunities30.xsd"/>
+<systemSuffix systemIdSuffix="opportunities30.xsd" uri="Grant/grant30/opportunities30.xsd"/>
+<system systemId="http://www.elsevier.com/xml/schema/grant/grant-3.0/programs30.xsd" uri="Grant/grant30/programs30.xsd"/>
+<systemSuffix systemIdSuffix="programs30.xsd" uri="Grant/grant30/programs30.xsd"/>
+</group>
+<!--................... GRANT 3.0 END ...................-->
+
+<!-- .......................... GRANT 4.0 START ...................-->
+<group>
+<system systemId="http://www.elsevier.com/xml/schema/grant/grant-4.0/awards40.xsd" uri="Grant/grant40/awards40.xsd"/>
+<systemSuffix systemIdSuffix="awards40.xsd" uri="Grant/grant40/awards40.xsd"/>
+<system systemId="http://www.elsevier.com/xml/schema/grant/grant-4.0/fundingbodies40.xsd" uri="Grant/grant40/fundingBodies40.xsd"/>
+<systemSuffix systemIdSuffix="fundingbodies40.xsd" uri="Grant/grant40/fundingBodies40.xsd"/>
+<system systemId="http://www.elsevier.com/xml/schema/grant/grant-4.0/opportunities40.xsd" uri="Grant/grant40/opportunities40.xsd"/>
+<systemSuffix systemIdSuffix="opportunities40.xsd" uri="Grant/grant40/opportunities40.xsd"/>
+<system systemId="http://www.elsevier.com/xml/schema/grant/grant-4.0/programs40.xsd" uri="Grant/grant40/programs40.xsd"/>
+<systemSuffix systemIdSuffix="programs40.xsd" uri="Grant/grant40/programs40.xsd"/>
+</group>
+<!--................... GRANT 4.0 END ...................-->
+
+<!-- .......................... GRANT 4.1 START ...................-->
+<group>
+<system systemId="http://www.elsevier.com/xml/schema/grant/grant-4.1/awards41.xsd" uri="Grant/grant41/awards41.xsd"/>
+<systemSuffix systemIdSuffix="awards41.xsd" uri="Grant/grant41/awards41.xsd"/>
+<system systemId="http://www.elsevier.com/xml/schema/grant/grant-4.1/fundingbodies41.xsd" uri="Grant/grant41/fundingBodies41.xsd"/>
+<systemSuffix systemIdSuffix="fundingbodies41.xsd" uri="Grant/grant41/fundingBodies41.xsd"/>
+<system systemId="http://www.elsevier.com/xml/schema/grant/grant-4.1/opportunities41.xsd" uri="Grant/grant41/opportunities41.xsd"/>
+<systemSuffix systemIdSuffix="opportunities41.xsd" uri="Grant/grant41/opportunities41.xsd"/>
+<system systemId="http://www.elsevier.com/xml/schema/grant/grant-4.1/programs41.xsd" uri="Grant/grant41/programs41.xsd"/>
+<systemSuffix systemIdSuffix="programs41.xsd" uri="Grant/grant41/programs41.xsd"/>
+</group>
+<!--................... GRANT 4.1 END ...................-->
+        
+<!--.................... AnI 5.12 ....................-->
+        
+<group>
+  <system systemId="http://www.elsevier.com/xml/ani/ani512.xsd" uri="Opsbank/ani512/ani512.xsd"/>
+  <systemSuffix systemIdSuffix="ani512.xsd" uri="Opsbank/ani512/ani512.xsd"/>
+  <system systemId="http://www.elsevier.com/xml/ani/ani512-input.xsd" uri="Opsbank/ani512-input/ani512-input.xsd"/>
+  <systemSuffix systemIdSuffix="ani512-input.xsd" uri="Opsbank/ani512-input/ani512-input.xsd"/>
+  <system systemId="http://www.elsevier.com/xml/ani/ani512-input-CAR.xsd" uri="Opsbank/ani512-input/ani512-input-CAR.xsd"/>
+  <systemSuffix systemIdSuffix="ani512-input-CAR.xsd" uri="Opsbank/ani512-input/ani512-input-CAR.xsd"/>
+  <system systemId="http://www.elsevier.com/xml/ani/ani512-input-delta.xsd" uri="Opsbank/ani512-input/ani512-input-delta.xsd"/>
+  <systemSuffix systemIdSuffix="ani512-input-delta.xsd" uri="Opsbank/ani512-input/ani512-input-delta.xsd"/>
+  <system systemId="http://www.elsevier.com/xml/ani/opsbankii-contentlist.xsd" uri="Opsbank/ani512-input-contentlist/opsbankii-contentlist.xsd"/>
+  <systemSuffix systemIdSuffix="opsbankii-contentlist.xsd" uri="Opsbank/ani512-input-contentlist/opsbankii-contentlist.xsd"/>
+</group>
+        
+<!--.................... AnI 5.13 ....................-->
+
+<group>
+  <system systemId="http://www.elsevier.com/xml/ani/ani513.xsd" uri="Opsbank/ani513/ani513.xsd"/>
+  <systemSuffix systemIdSuffix="ani513.xsd" uri="Opsbank/ani513/ani513.xsd"/>
+  <system systemId="http://www.elsevier.com/xml/ani/ani513-input.xsd" uri="Opsbank/ani513-input/ani513-input.xsd"/>
+  <systemSuffix systemIdSuffix="ani513-input.xsd" uri="Opsbank/ani513-input/ani513-input.xsd"/>
+  <system systemId="http://www.elsevier.com/xml/ani/ani513-input-CAR.xsd" uri="Opsbank/ani513-input/ani513-input-CAR.xsd"/>
+  <systemSuffix systemIdSuffix="ani513-input-CAR.xsd" uri="Opsbank/ani513-input/ani513-input-CAR.xsd"/>
+  <system systemId="http://www.elsevier.com/xml/ani/ani513-input-delta.xsd" uri="Opsbank/ani513-input/ani513-input-delta.xsd"/>
+  <systemSuffix systemIdSuffix="ani513-input-delta.xsd" uri="Opsbank/ani513-input/ani513-input-delta.xsd"/>
+  <system systemId="http://www.elsevier.com/xml/ani/opsbankii-contentlist.xsd" uri="Opsbank/ani513-input-contentlist/opsbankii-contentlist.xsd"/>
+  <systemSuffix systemIdSuffix="opsbankii-contentlist.xsd" uri="Opsbank/ani513-input-contentlist/opsbankii-contentlist.xsd"/>
+</group>
+        
+<!--.................... AnI 5.14 ....................-->
+        
+<group>
+  <system systemId="http://www.elsevier.com/xml/ani/ani514.xsd" uri="Opsbank/ani514/ani514.xsd"/>
+  <systemSuffix systemIdSuffix="ani514.xsd" uri="Opsbank/ani514/ani514.xsd"/>
+  <system systemId="http://www.elsevier.com/xml/ani/ani514-input.xsd" uri="Opsbank/ani514-input/ani514-input.xsd"/>
+  <systemSuffix systemIdSuffix="ani514-input.xsd" uri="Opsbank/ani514-input/ani514-input.xsd"/>
+  <system systemId="http://www.elsevier.com/xml/ani/ani514-input-CAR.xsd" uri="Opsbank/ani514-input/ani514-input-CAR.xsd"/>
+  <systemSuffix systemIdSuffix="ani514-input-CAR.xsd" uri="Opsbank/ani514-input/ani514-input-CAR.xsd"/>
+  <system systemId="http://www.elsevier.com/xml/ani/ani514-input-delta.xsd" uri="Opsbank/ani514-input/ani514-input-delta.xsd"/>
+  <systemSuffix systemIdSuffix="ani514-input-delta.xsd" uri="Opsbank/ani514-input/ani514-input-delta.xsd"/>
+  <system systemId="http://www.elsevier.com/xml/ani/opsbankii-contentlist.xsd" uri="Opsbank/ani514-input-contentlist/opsbankii-contentlist.xsd"/>
+  <systemSuffix systemIdSuffix="opsbankii-contentlist.xsd" uri="Opsbank/ani514-input-contentlist/opsbankii-contentlist.xsd"/>
+</group>
+        
+        
+        
+<!-- JM  9 June 2010  Added OpsbankII output schema, based on Vtool's catalog
+<system systemId="http://www.elsevier.com/xml/ani/ani512.xsd" uri="file:/c:/Jos/SVN/trunk/DMT/Opsbank/ani512/ani512.xsd"/>
+<system systemId="ait.xsd" uri="file:/c:/Jos/SVN/trunk/DMT/Opsbank/ani512/ait.xsd "/>
+<system systemId="ce.xsd" uri="file:/c:/Jos/SVN/trunk/DMT/Opsbank/ani512/ce.xsd"/>
+<system systemId="ani-ce.xsd" uri="file:/c:/Jos/SVN/trunk/DMT/Opsbank/ani512/ani-ce.xsd "/>
+<system systemId="xml.xsd" uri="file:/c:/Jos/SVN/trunk/DMT/Opsbank/ani512/xml.xsd"/>
+-->
+
+</catalog>

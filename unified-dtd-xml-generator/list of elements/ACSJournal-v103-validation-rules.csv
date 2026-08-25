@@ -1,0 +1,259 @@
+element,contentModel,requiredChildren,optionalChildren,requiredAttributes,optionalAttributes
+abbrev-journal-title,pcdata,,,,
+abstract,"(title?, p+)",p,title,,
+abstract-graphic,%graphic-model;,,,,
+abstract-group,(%abstract-group-model;),,,,use-first-para
+access-date,pcdata,,,,
+ack,"((%label.class;)?, title?, live-change*, 
+                         p*, sec*)",,title|live-change|p|sec,,id
+acs-biochem,"((%label.class;)?, note?, acs-cite-author+, 
+                         etal?, year, article-title?, source, 
+                         volume?, issue?, ((fpage, lpage?) | elocation-id),
+                         uri?, note?, doi?, pub-id?, issn?)",acs-cite-author|year|source|fpage|elocation-id,note|etal|article-title|volume|issue|lpage|uri|doi|pub-id|issn,,
+acs-cite-author,"((surname, initials?, suffix?) | collab)",surname|collab,initials|suffix,,
+acs-no-titles,"((%label.class;)?, note?, acs-cite-author+, 
+                         etal?, source, year, volume?, issue?, 
+                         ((fpage, lpage?) | elocation-id), uri?, 
+                         note?, doi?, pub-id?, issn?)",acs-cite-author|source|year|fpage|elocation-id,note|etal|volume|issue|lpage|uri|doi|pub-id|issn,,
+acs-titles,"((%label.class;)?, %acs-titles-mix;)",,,,
+add-correct,"(previous+, change-desc)",previous|change-desc,,,
+addr-line,pcdata,,,,
+address,(%address.class; | %ext-link.class;)*,,,,
+aff,pcdata,,,,id|rid
+alt-person-name,pcdata,,,,alt-name-type|nickname|||xml:lang|font-name|altimg
+anchor,empty,,,,rid
+app,"(%sec-opt-title-model;, 
+                         (%display-meta.class;)*)",,,id,
+article-title,pcdata,,,,
+ascii-abstract,"(title?, p+)",p,title,,
+ascii-synopsis,pcdata,,,,
+ascii-title,pcdata,,,,
+author-notes,"(title?, (%corresp.class; | %fn.class;)+ )",,title,,id|rid
+back,%back-model;,,,,
+bibref,pcdata,,,rid,
+bibref-group,pcdata,,,,
+bio,"(title?, live-change*, bio-pic*, 
+                        (%just-para.class;)+ )",,title|live-change|bio-pic,,id|rid|bio-display|web|#IMPLIED
+bio-pic,%graphic-model;,,,,%inline-graphic-atts;
+body,%body-model;,,,,
+bold,pcdata,,,,
+break,empty,,,,
+byline,pcdata,,,,
+caution,pcdata,,,,
+ccc-price,pcdata,,,,
+change-desc,"(title?, (%para-level;)*, (%sec.class;)*)",,title,,
+chemical-name,pcdata,,,,id
+chemical-process,pcdata,,,,
+citation,%citation-model;,,,,id|citation-type
+coden,pcdata,,,,
+collab,pcdata,,,,collab-type|id
+conf-acronym,pcdata,,,,
+conf-date,pcdata,,,,
+conf-loc,pcdata,,,,
+conf-name,pcdata,,,,
+conf-num,pcdata,,,,
+conf-sponsor,pcdata,,,,
+conf-theme,pcdata,,,,
+conference,"(conf-date, (conf-name | conf-acronym )+, 
+                         conf-num?, conf-loc?, conf-sponsor*, 
+                         conf-theme?)",conf-date|conf-name|conf-acronym,conf-num|conf-loc|conf-sponsor|conf-theme,,
+contract-num,pcdata,,,,award-type
+contrib,"((%name.class;)*,   
+                          (%contrib-info.class;)*, contrib-meta? )",,contrib-meta,,active|retired|aff-type|government|#IMPLIED|#IMPLIED|||deceased|yes)|ID|(acs|#IMPLIED|||rid|role|%might-link-atts;|(on
+contrib-group,"(contrib+, (%contrib-info.class;)* )",contrib,,,
+contrib-meta,((%external-identifier.class;)+),,,,
+copyright-holder,pcdata,,,,shared|not-ACS|USGovt
+copyright-statement,pcdata,,,,
+copyright-year,pcdata,,,,
+corresp,pcdata,,,,id
+country,pcdata,,,,
+cover-date,%date-flex-model;,,,,
+cover-desc,%cover-desc-model;,,,,
+cover-title,pcdata,,,,
+credits,pcdata,,,,
+date,%date-model;,,,,
+date-group,"(date, display-date)",date|display-date,,,
+day,pcdata,,,,
+db-info-avail,pcdata,,,,
+db-link,pcdata,,,,db-name|db-identifier
+db-link-group,( (db-link*) | (db-info-avail*) ),,db-link|db-info-avail,,
+def,((%just-para.class;)+ ),,,,rid|id
+def-head,pcdata,,,,
+def-item,"(term, def*)",term,def,,id
+def-list,%def-list-model;,,,,
+dek,pcdata,,,,
+department,pcdata,,,,id|rid|dept-type
+disp-formula,pcdata,,,,id|%display-minor-atts;
+disp-quote,"(title?, (%para-level;)*,
+                         (%display-meta.class;)* )",,title,,
+display-date,pcdata,,,,
+document,%document-model;,,,,
+document-id,pcdata,,,,
+document-meta,%document-meta-model;,,,,
+document-subtitle,pcdata,,,,
+document-subtype-name,pcdata,,,,
+document-title,pcdata,,,,
+document-type-name,pcdata,,,,
+doi,pcdata,,,,
+edition,pcdata,,,,
+elocation-id,pcdata,,,,
+email,pcdata,,,,
+end-notes-group,"(title?, live-change*, (%fn.class;)+)",,title|live-change,,id
+etal,pcdata,,,,
+expanded,pcdata,,,expand-doi,expand-loc
+ext-link,pcdata,,,,id|ext-link-type|%reference-atts;
+external-id,%external-id-model;,,,id_value|id_type,source-system
+facility-info,"(facility-source*, pi*, contract-num*, 
+	 principal-award-recipient*, open-access-sponsor*)",,facility-source|pi|contract-num|principal-award-recipient|open-access-sponsor,,id
+facility-source,pcdata,,,,facility-source-type
+fax,pcdata,,,,
+floats-wrap,%floats-wrap-model;,,,,
+fn,"((%label.class;)?, 
+                         (%just-para.class; | %citation.class;)+ )",,,id,
+fpage,pcdata,,,,
+funding-info,"(funding-source*, pi*, contract-num*, 
+					principal-award-recipient*, open-access-sponsor*)",,funding-source|pi|contract-num|principal-award-recipient|open-access-sponsor,,
+funding-source,pcdata,,,,country|funding-source-type
+genus-species,pcdata,,,,
+given-names,pcdata,,,,search-version
+glyph-data,pcdata,,,,id|format|resolution|x-size|y-size
+glyph-ref,empty,,,,glyph-data
+gov,pcdata,,,,
+head,pcdata,,,,
+history,((date | date-group | cover-date)+),date|date-group|cover-date,,,
+hot-news-description,pcdata,,,,
+index-entry-author,(name),name,,rid,
+index-entry-group,(index-entry-author)*,,index-entry-author,,
+initials,pcdata,,,,
+inline-formula,pcdata,,,,
+institution,pcdata,,,,%might-link-atts;
+isbn,pcdata,,,,
+issn,pcdata,,,,issn-type|mni
+issue,pcdata,,,,
+italic,pcdata,,,,
+journal-id,pcdata,,,,
+journal-meta,"(journal-id+, journal-title*,
+                         journal-subtitle*, abbrev-journal-title*, 
+                         issn*, coden?, publisher, journal-uri?, kwd-group*)",journal-id|publisher,journal-title|journal-subtitle|abbrev-journal-title|issn|coden|journal-uri|kwd-group,,
+journal-subtitle,pcdata,,,,
+journal-title,pcdata,,,,
+journal-uri,pcdata,,,,id|%reference-atts;
+keep-together,pcdata,,,,
+kwd,pcdata,,,,id
+kwd-group,(%kwd.class;)+,,,,id|kwd-display|web|||level|issue|||primary|no|kwd-assigner|editor|||kwd-group-type
+label,pcdata,,,,
+license,%license-model;,,,,
+list,"(title?, list-item+)",list-item,title,,"list-type|label|""label"""
+list-item,"(label?, 
+                          (%just-para.class; | %list.class;)+ )",,label,,id
+live-change,"(previous+, change-desc)",previous|change-desc,,,
+lpage,pcdata,,,,
+metadata,%metadata-model;,,,,
+middle-names,pcdata,,,,search-version
+monospace,pcdata,,,,
+month,pcdata,,,,
+name,pcdata,,,,
+named-content,pcdata,,,,
+note,"((%label.class;)?, kwd-group*, 
+                         (%just-para.class;)+ )",,kwd-group,,id
+notes,%sec-opt-title-model;,,,,id|notes-type
+object-permissions,"(copyright-statement?, copyright-holder?, 
+                         credits?, ownership-statement?, 
+                         usage-flags?)",,copyright-statement|copyright-holder|credits|ownership-statement|usage-flags,,
+on-behalf-of,pcdata,,,,
+open-access-sponsor,"((%name.class;)*,   
+                          (%contrib-info.class;)* )",,,,contribs
+overline,pcdata,,,,
+ownership-disc-date,(%date-model;),,,,
+ownership-statement,pcdata,,,,
+p,pcdata,,,,
+paper-of-week-blurb,pcdata,,,,
+paper-of-week-head,pcdata,,,,
+patent,pcdata,,,,
+permissions,"(copyright-statement?, copyright-year?, 
+                          copyright-holder?, ccc-price?, license*,
+                          ownership-statement?, 
+                          ownership-disc-date?)",,copyright-statement|copyright-year|copyright-holder|ccc-price|license|ownership-statement|ownership-disc-date,,open-access|sponsored||
+person-group,%person-group-model;,,,,person-group-type
+phone,pcdata,,,,
+pi,pcdata,,,,
+plain-language-summary,pcdata,,,,
+prefix,pcdata,,,,
+previous,empty,,,prev-doi,prev-loc
+principal-award-recipient,"((%name.class;)*,   
+                          (%contrib-info.class;)* )",,,,
+private-char,((glyph-data | glyph-ref) | inline-graphic*),glyph-data|glyph-ref,inline-graphic,,
+processing-alert,pcdata,,,,
+processing-alerts,(processing-alert+),processing-alert,,,rid
+processing-meta,%processing-meta-model;,,,,msc-type|msc-subtype|msc-priority
+processing-relationship,pcdata,,,,
+processing-relationships,(processing-relationship+),processing-relationship,,,
+product,pcdata,,,,id|product-type
+product-name,pcdata,,,,
+production-flags,empty,,,,
+pub-date,%date-model;,,,,pub-type
+pub-id,pcdata,,,,pub-id-type
+publisher,"(publisher-name, publisher-loc?)",publisher-name,publisher-loc,,
+publisher-loc,pcdata,,,,
+publisher-name,pcdata,,,,
+ref,"((%label.class;)?, live-change*,
+                         (acs-titles | acs-no-titles | acs-biochem | 
+                          citation | note)+ )",acs-titles|acs-no-titles|acs-biochem|citation|note,live-change,,id
+ref-list,"((%label.class;)?, title?, live-change*, 
+                         ref*)",,title|live-change|ref,,id
+related-document,pcdata,,,,
+role,pcdata,,,,
+rss-description,pcdata,,,,
+run-head-author,pcdata,,,,
+run-head-title,pcdata,,,,
+sc,pcdata,,,,
+season,pcdata,,,,
+sec,%sec-opt-title-model;,,,,
+sec-meta,%sec-meta-model;,,,,
+series,pcdata,,,,
+si,"((%id.class;)?, title?, si-usage-flags?,
+                         si-desc?, add-correct?,
+                         (%display-meta.class;)*)",,title|si-usage-flags|si-desc|add-correct,,id|file-type
+si-desc,(p+),p,,,
+si-group,(si+),si,,,
+si-usage-flags,empty,,,,info-type|si-use|peer)
+sig-block,pcdata,,,,rid
+source,pcdata,,,,
+speaker,pcdata,,,,
+special-issue,pcdata,,,,
+speech,"(speaker?, (%just-para.class;)+ )",,speaker,,id|speaker-role|moderator|||interpreter
+spine-title,pcdata,,,,
+spotlight-teaser,pcdata,,,,
+std,pcdata,,,,
+strike,pcdata,,,,
+style,pcdata,,,,
+sub,pcdata,,,,arrange
+suffix,pcdata,,,,
+sup,pcdata,,,,arrange
+surname,pcdata,,,,search-version
+synopsis,pcdata,,,,
+target,pcdata,,,target-type,id
+tech-disp-file,empty,,,,id|file-type|LaTeX|||version
+term,pcdata,,,,rid|id
+term-head,pcdata,,,,
+tie-bar-end,%tie-bar-end-model;,,,,
+tie-bar-start,%tie-bar-start-model;,,,,
+time-stamp,pcdata,,,,
+title,pcdata,,,,
+title-group,"(run-head-author?, run-head-title?,
+                         paper-of-week-head?, cover-title?, 
+                         spine-title?, ascii-title?)",,run-head-author|run-head-title|paper-of-week-head|cover-title|spine-title|ascii-title,,
+toc-category,pcdata,,,,
+toc-topic,pcdata,,,,
+underline,pcdata,,,,
+uri,pcdata,,,,%might-link-atts;
+usage-flags,empty,,,,use-permitted|web|#IMPLIED||
+verse-group,"((verse-line | verse-group)+, 
+                         (%display-meta.class;)*)",verse-line|verse-group,,,id
+verse-line,pcdata,,,,
+volume,pcdata,,,,
+web-abstract,pcdata,,,,
+web-title,pcdata,,,,
+x,pcdata,,,,
+xref,pcdata,,,rid,%reference-atts;
+year,pcdata,,,,

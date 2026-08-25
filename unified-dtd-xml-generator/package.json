@@ -1,0 +1,46 @@
+{
+  "name": "unified-dtd-xml-generator",
+  "version": "1.0.0",
+  "description": "A unified Node.js system to parse any DTD file and generate valid XML test data with coverage tracking",
+  "type": "module",
+  "main": "src/unified-cli.js",
+  "bin": {
+    "unified-dtd": "src/unified-cli.js"
+  },
+  "scripts": {
+    "test": "node --experimental-vm-modules node_modules/jest/bin/jest.js",
+    "test:watch": "node --experimental-vm-modules node_modules/jest/bin/jest.js --watch",
+    "test:coverage": "node --experimental-vm-modules node_modules/jest/bin/jest.js --coverage",
+    "parse": "node src/unified-cli.js parse",
+    "generate-config": "node src/unified-cli.js generate-config",
+    "generate-xml": "node src/unified-cli.js generate-xml",
+    "track-coverage": "node src/unified-cli.js track-coverage",
+    "analyze": "node src/unified-cli.js analyze"
+  },
+  "keywords": [
+    "dtd",
+    "xml",
+    "parser",
+    "generator",
+    "test-data",
+    "elsevier",
+    "acs",
+    "jats",
+    "coverage-tracking"
+  ],
+  "author": "TNQ Technologies",
+  "license": "ISC",
+  "dependencies": {
+    "fast-xml-parser": "^5.3.3",
+    "js-yaml": "^4.1.1",
+    "xmldom": "^0.6.0",
+    "xpath": "^0.0.34"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "fast-check": "^3.15.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

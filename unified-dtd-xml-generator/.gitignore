@@ -1,0 +1,10 @@
+node_modules/
+output/
+reports/
+schemas/
+configs/
+*.log
+.env
+credentials.json
+coverage/
+.DS_Store
